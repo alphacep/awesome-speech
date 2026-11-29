@@ -7,6 +7,8 @@ Underresourced language, only CV (160 hours) and Fleurs (tiny) datasets around.
    * <https://huggingface.co/NMikka> finetuning all major TTS (OmniVoice, Kokoro, etc). Good finetuned models but dataset needs more work
    * https://github.com/facebookresearch/omnilingual-asr works rather well. V2 version is not very meaningful, only 7B is better, smaller models are worse.
    * https://huggingface.co/tabluka90/georgian-f5-tts
+   * https://huggingface.co/lukab/ka-fastconformer
+   * https://huggingface.co/datasets/basis-ai/basis-conversations-1500 has some Georgian data
 
 ## ASR accuracy results
 
@@ -19,4 +21,5 @@ Underresourced language, only CV (160 hours) and Fleurs (tiny) datasets around.
 |         OmnilingualASR 7B   LLM     |  6.4 | 12.3  |
 |         OmnilingualASR 7B   LLM V2  |  6.6 | 12.1  |
 |         GigaAM Multilingual v2      | 2.35 | 7.87 |
+|         Fastconformer Lucab          | 4.09 | 12.68 |
 | Rover (Omni 7B V2 + Vosk + Nemo)  |  1.77 |  7.65  |
