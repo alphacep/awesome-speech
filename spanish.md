@@ -15,6 +15,16 @@
 
 Rover = Vosk + Kroko + Parakeet + Qwen3 + Cohere + Thewhisper
 
+Rover is not a model. It combines the transcripts of the listed systems
+by word-level voting (NIST ROVER, Fiscus 1997).
+
+## Test sets
+
+  * Calls - telephone speech; the source of this test set isn't documented
+  * MLS - Multilingual LibriSpeech, read audiobooks <https://www.openslr.org/94/>
+  * MTedX - Multilingual TEDx, recorded talks <https://www.openslr.org/100/>
+  * Fleurs - read Wikipedia sentences <https://huggingface.co/datasets/google/fleurs>
+
 
 ## Some extra leaderboards
 
