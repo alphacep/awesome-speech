@@ -1,9 +1,9 @@
 # Awesome Speech
 
-We beleive that each language is unique and speech processing goes beyond simple bytes. We collected
-here resources that implement language-specific features.
+We believe that each language is unique and speech processing goes beyond simple bytes. We collected
+resources that implement language-specific features.
 
-For now only few languages here but we will add more.
+For now only a few languages here, but we will add more.
 
   * [Arabic](arabic.md)
   * [Bengali](bengali.md)
