@@ -26,8 +26,9 @@ Turkic language with quite variable accents from different regions
    * https://huggingface.co/collections/navai-uz/navai-whisper-collection - Whisper models from Navai https://navai.pro
    * https://huggingface.co/uzinfocom-edu-ai/asr-uz-fastconformer-large - fastconformer (cv + issai + uzvoice + islomov)
    * https://huggingface.co/Abduqayum/whisper-uzbek-medium-callcenter - whisper with callcenter augmentation
-   * ROVER (Rubai + Giga + Rifkat + Kotlib + Nemo)
    * https://huggingface.co/baisalovar/Tynda-ASR-uz
+   * https://github.com/dkaraush/tinyasr
+   * ROVER (tinyasr + giga_multi_v2 + whisper_islomov + giga_large + whisper_kotc + vosk + rifkat)
 
 ## TTS
 
@@ -48,13 +49,14 @@ Turkic language with quite variable accents from different regions
 | Omnilingual LLM 7B V2       | 20.74 |  57.92 |   16.90 |  29.30 |       45.44 |       – |     – |
 | Rifkat STT v2 (wav2vec + LM)|  6.46 |  28.02 |   20.03 |   7.74 |       21.75 |    8.89 | 44.44 |
 | Nvidia FastConformer        |  8.86 |  57.49 |   15.10 |  14.37 |       28.85 |    6.61 | 54.56 |
-| Nvidia FastConformer Uzinfocom |  9.18 |  41.93 |   14.10|  14.07 |     30.45 |    6.71 | 36.02 |
+| Nvidia FastConformer Uzinfocom | 9.18  41.93 |   14.10 |  14.07 |     30.45 |    6.71 | 36.02 |
 | Whisper Medium Kotib        |  8.92 |   9.74 |    7.72 |  14.05 |       33.42 |    5.93 | 22.04 |
-| Whisper Medium Rubai        |  8.52 |  10.03 |   4.74*|  12.06 |       31.73 |    6.65 | 24.58 |
-| Whisper Medium Navai        |  7.28 |  25.95 |   7.64  |  9.21 |       24.42 |    7.64 | 46.06 |
-| GigaAM Multilingual         |  7.24 |  46.79 |   11.96 |  11.30 |       29.58 |    6.58 | 23.17 |
+| Whisper Medium Rubai        |  8.52 |  10.03 |    4.74*|   12.06 |       31.73 |    6.65 | 24.58 |
+| Whisper Medium Navai        |  7.28 |  25.95 |   7.64  |   9.21 |       24.42 |    7.64 | 46.06 |
+| GigaAM Multilingual         |  7.24 |  46.79 |   11.96 |   11.30 |       29.58 |    6.58 | 23.17 |
 | GigaAM Multilingual Large   |  5.52 |  38.95 |    8.82 |   8.77 |       26.40 |    5.93 | 20.82 |
 | **GigaAM Multilingual V2**  |  4.29 |  22.65 |    6.23 |   7.18 |       22.04 |    5.31 | 18.71 |
-| **Rover**                   |**4.17**|**13.22**|**5.64**|**6.67**|    **21.19**| **4.16**|**17.88**|
+| Tinyasr                     |  6.42 |  10.29 |   10.61 |  11.64 |       29.58 |    5.27 | 18.97 |
+| **Rover**                   |**3.99**|**7.98**|**5.30**|**6.29**|    **19.39**| **4.95**|**17.95**|
 
 * Likely Rubai Fleurs results are cheating, test included into training
