@@ -10,6 +10,7 @@
   * <https://huggingface.co/Peacockery/omni-ctc-300m-farsi>
   * <https://huggingface.co/mehdi-hf/nemotron-asr-streaming-farsi>
   * <https://huggingface.co/areffarhadi/Taraneh-WLarge>
+  * <https://github.com/dkaraush/tinyasr>
 
 Other historical models
 
@@ -70,8 +71,9 @@ WER results
 | Peacock Omni 300M     |        22.71 |    33.08 |   11.24 |       8.97 |
 | Reza2kn Koochik 1.0   |    **13.01** |    32.16 | **9.19** |   **8.04** |
 | Mehdi Nemotron        |        19.83 |    29.90 |   10.58 |      11.96 |
-| Whisper Taraneh Large |        16.39 | **28.67** |   16.16 |      17.62 |
-| Rover                 |        13.16 |    25.42 |    6.96 |       7.37 |
+| Whisper Taraneh Large |        16.39 |    28.67 |   16.16 |      17.62 |
+| TinyASR               |        15.84 | **26.94**|   10.04 |      11.28 |
+| Rover                 |        11.13 |    24.57 |    6.23 |       6.54 |
 
 Some models like Nemo FC are overtrained on Common Voice because CV train and test intersect
 
