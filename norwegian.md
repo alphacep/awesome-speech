@@ -10,6 +10,9 @@ Parakeet v3 does not support Norwegian.
 
 NST dataset for Norwegian is a good start but resources are limited. Some parlamentary speech and not much youtube.
 
+### Recent release from Klang
+
+https://huggingface.co/KlangAI/pianissimo-no
 
 ### ASR results
 
