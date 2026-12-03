@@ -11,6 +11,7 @@
 |         Whisper3 Turbo    | 30.9   | 3.5   |    6.7  |  2.9 |
 |         TheWhisper3 Turbo | 25.2   | 2.4   |  5.8    |  2.9 |
 |    Moonshine Base Spanish | 35.4   | 5.0   |  9.3    |  4.2 |
+|         Tinyasr           | 34.07  | 6.03  |  9.72   | 5.01 |
 |         Rover             | 20.6   | 2.3   |  5.7    |  2.4 |
 
 Rover = Vosk + Kroko + Parakeet + Qwen3 + Cohere + Thewhisper
