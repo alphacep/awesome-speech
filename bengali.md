@@ -42,6 +42,12 @@ We test the following models:
    * <https://github.com/AI4Bharat/IndicConformerASR> - latest model from AI4Bharat
    * <https://huggingface.co/hishab/titu_stt_bn_fastconformer> - not well known but good Bangla model
 
+Some other models to test:
+
+   * From https://huggingface.co/ehzawad
+   * https://huggingface.co/ehzawad/Voxtral-Mini-Slim-bn
+   * https://huggingface.co/ehzawad/Rumble-2-Flash-bn
+
 Despite data amounts the WER is still quite high. This is mostly due to lack of proper annotation in training databases. Models are very dialect-dependent.
 
 |                             | CV  | Fleurs | Indic TTS|       Kathbath | Kathbath Noisy | Respin | Subakko | Banspeech |
