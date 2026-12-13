@@ -47,6 +47,7 @@ Some other models to test:
    * From https://huggingface.co/ehzawad
    * https://huggingface.co/ehzawad/Voxtral-Mini-Slim-bn
    * https://huggingface.co/ehzawad/Rumble-2-Flash-bn
+   * https://huggingface.co/SayedShaun/bangla-zipformer-onnx
 
 Despite data amounts the WER is still quite high. This is mostly due to lack of proper annotation in training databases. Models are very dialect-dependent.
 
